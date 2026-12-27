@@ -18,4 +18,4 @@ If `MAKEFUN_OUTPUT_DIR` is unset, `OUTPUT_DIR` can name the destination instead:
 OUTPUT_DIR=out python3 main.py
 ```
 
-The program creates the destination directory if needed and writes `entry.txt` inside it. If neither output variable is set, it uses `/output`. With either command above, the output is `out/entry.txt`. The file is encoded as UTF-8 and ends immediately after the final character: no trailing newline is added. The program prints the entry's character count to stderr.
+The program creates the destination directory if needed and writes `entry.txt` inside it. If neither output variable is set, it uses `/output`. When both variables are set, `MAKEFUN_OUTPUT_DIR` takes precedence. With either command above, the output is `out/entry.txt`. The file is encoded as UTF-8 and ends immediately after the final character: no trailing newline is added. The program prints the entry's character count to stderr.
